@@ -15,4 +15,25 @@ default 주소 : https://localhost
 ## Response
 
 ### Success
-[[file:///C:/Users/mindo/Downloads/%EC%8B%A4%ED%96%89%20%EA%B2%B0%EA%B3%BC%20%EC%BA%A1%EC%B2%98/text%20search%20response.PNG]]
+{   
+"content" : [  
+{   
+"id" : 12,   
+"brandN," : "삐아",  
+"untNm" : 삐아 네버다이 틴트 - 01실속파",  
+"color" : "C24E58",  
+"price" : 7000,  
+"similarity" : null,  
+"repImg" : "/images/prdimg/20201116/10006393/10006393_D_001_360.jpg"  
+},   
+{  
+"id" : 13,  
+"brandN," : "삐아",  
+"untNm" : 삐아 네버다이 틴트 - 02의리파",  
+"color" : "CC4D3F",  
+"price" : 7000,  
+"similarity" : null,  
+"repImg" : "/images/prdimg/20201116/10006393/10006393_D_001_360.jpg"  
+}  
+]  
+}  
