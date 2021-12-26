@@ -15,4 +15,4 @@ default 주소 : https://localhost
 ## Response
 
 ### Success
-[[file:///C:/Users/mindo/Downloads/%EC%8B%A4%ED%96%89%20%EA%B2%B0%EA%B3%BC%20%EC%BA%A1%EC%B2%98/text%20search%20response.PNG)]]
+[[file:///C:/Users/mindo/Downloads/%EC%8B%A4%ED%96%89%20%EA%B2%B0%EA%B3%BC%20%EC%BA%A1%EC%B2%98/text%20search%20response.PNG]]
