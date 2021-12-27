@@ -6,7 +6,7 @@ default 주소 : https://localhost
 |------|---|---|
 |POST| /item/result|텍스트 검색|
 
-- ex1. 
+# Ex1. 
 ## Request Body 
 {   
    "searchBy" : "itemNm",     
@@ -40,7 +40,7 @@ default 주소 : https://localhost
 }  
 
 
-- ex2.  
+# Ex2.  
 ## Request Body  
 {   
    "searchBy" : "color",     
