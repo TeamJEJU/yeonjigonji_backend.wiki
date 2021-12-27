@@ -4,7 +4,7 @@ default 주소 : https://localhost
 
 |메소드|경로|설명|
 |------|---|---|
-|POST| /item/result|텍스트 검색|
+|GET| /item/result|텍스트 검색|
 
 # Ex1. 
 ## Request Body 
