@@ -1,4 +1,4 @@
-# postSearchText
+# getSearchText
 
 default 주소 : https://localhost
 
